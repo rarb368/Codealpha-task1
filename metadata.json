@@ -1,0 +1,6 @@
+{
+  "name": "Science Flashcards & Notes",
+  "description": "An offline-first educational Android app for students across all grade levels to study Biology, Chemistry, and Physics with interactive flashcards, auto-saved structured notes, scientific diagrams, and favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

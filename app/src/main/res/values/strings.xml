@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Science Flashcards &amp; Notes</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_flashcards">Flashcards</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_profile">Profile</string>
+    <string name="subject_biology">Biology</string>
+    <string name="subject_chemistry">Chemistry</string>
+    <string name="subject_physics">Physics</string>
+    <string name="action_show_answer">Show Answer</string>
+    <string name="action_hide_answer">Show Question</string>
+    <string name="action_next">Next</string>
+    <string name="action_previous">Previous</string>
+    <string name="action_shuffle">Shuffle</string>
+    <string name="action_add_flashcard">New Flashcard</string>
+    <string name="action_add_note">New Note</string>
+    <string name="offline_ready_badge">100% Offline Ready</string>
+</resources>
