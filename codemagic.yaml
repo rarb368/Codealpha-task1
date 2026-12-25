@@ -1,0 +1,16 @@
+
+workflows:
+  android-build:
+    name: 3RM Android APK
+    max_build_duration: 120
+    instance_type: linux_x2
+
+    scripts:
+      - name: Build APK
+        script: |
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+    artifacts:
+      - "**/build/outputs/apk/**/*.apk"
+      
